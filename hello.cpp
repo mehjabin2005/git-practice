@@ -3,7 +3,7 @@ using namespace std;
 
 int main()
 {
-    cout<<"Hello Git and GitHub!"<<endl;
+    cout<<"I am learning GIT"<<endl;
     return 0;
 }
 
